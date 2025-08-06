@@ -1,0 +1,277 @@
+================================================================================
+FALCONTAG - PREDICTIVE MAINTENANCE COMPLIANCE REPORT
+================================================================================
+Report Generated: 2025-08-06 22:49:23
+
+
+This report provides a summary of the predictive maintenance analysis for all
+pharmaceutical assets. The analysis is based on sensor data processed by a
+trained Autoencoder model to detect deviations from normal operating conditions.
+A total of 5000 data points were analyzed, with 500 (10.00%) records flagged as
+anomalous.
+
+
+================================================================================
+DETAILED ANOMALOUS ASSET ANALYSIS
+================================================================================
+
+
+Container ID: C018
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-07 15:07:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - humidity_percent: 0.0445
+    - gps_signal_quality: 0.0209
+    - door_cycles: 0.0143
+    - temperature_celsius: 0.0048
+    - vibration_g: 0.0047
+
+--------------------------------------------------------------------------------
+
+Container ID: C003
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-08 03:31:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - door_cycles: 0.0638
+    - humidity_percent: 0.0226
+    - door_open_time_sec: 0.0111
+    - gps_signal_quality: 0.0081
+    - vibration_g: 0.0062
+
+--------------------------------------------------------------------------------
+
+Container ID: C012
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-07 23:09:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - door_open_time_sec: 0.0670
+    - airflow_rate_cfm: 0.0285
+    - internal_pressure_kpa: 0.0198
+    - door_cycles: 0.0160
+    - humidity_percent: 0.0111
+
+--------------------------------------------------------------------------------
+
+Container ID: C007
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-08 03:52:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - door_cycles: 0.0446
+    - humidity_percent: 0.0193
+    - gps_signal_quality: 0.0162
+    - airflow_rate_cfm: 0.0079
+    - temperature_celsius: 0.0054
+
+--------------------------------------------------------------------------------
+
+Container ID: C011
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-08 04:09:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - door_open_time_sec: 0.0288
+    - door_cycles: 0.0259
+    - humidity_percent: 0.0161
+    - internal_pressure_kpa: 0.0110
+    - airflow_rate_cfm: 0.0103
+
+--------------------------------------------------------------------------------
+
+Container ID: C019
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-07 03:36:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - door_open_time_sec: 0.0828
+    - door_cycles: 0.0354
+    - gps_signal_quality: 0.0256
+    - humidity_percent: 0.0214
+    - temperature_celsius: 0.0077
+
+--------------------------------------------------------------------------------
+
+Container ID: C006
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-07 10:40:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - door_cycles: 0.0315
+    - humidity_percent: 0.0233
+    - gps_signal_quality: 0.0092
+    - internal_pressure_kpa: 0.0059
+    - temperature_celsius: 0.0053
+
+--------------------------------------------------------------------------------
+
+Container ID: C016
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-06 02:11:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - door_open_time_sec: 0.1097
+    - door_cycles: 0.0249
+    - humidity_percent: 0.0183
+    - gps_signal_quality: 0.0118
+    - temperature_celsius: 0.0058
+
+--------------------------------------------------------------------------------
+
+Container ID: C008
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-07 14:13:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - humidity_percent: 0.0244
+    - door_cycles: 0.0193
+    - gps_signal_quality: 0.0112
+    - temperature_celsius: 0.0082
+    - internal_pressure_kpa: 0.0064
+
+--------------------------------------------------------------------------------
+
+Container ID: C014
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-07 18:14:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - humidity_percent: 0.0273
+    - door_cycles: 0.0257
+    - gps_signal_quality: 0.0133
+    - temperature_celsius: 0.0054
+    - power_consumption_watts: 0.0046
+
+--------------------------------------------------------------------------------
+
+Container ID: C017
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-07 13:21:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - door_open_time_sec: 0.0761
+    - door_cycles: 0.0302
+    - gps_signal_quality: 0.0121
+    - internal_pressure_kpa: 0.0109
+    - humidity_percent: 0.0074
+
+--------------------------------------------------------------------------------
+
+Container ID: C009
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-07 17:49:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - door_cycles: 0.0240
+    - humidity_percent: 0.0184
+    - gps_signal_quality: 0.0134
+    - internal_pressure_kpa: 0.0098
+    - airflow_rate_cfm: 0.0087
+
+--------------------------------------------------------------------------------
+
+Container ID: C013
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-05 17:38:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - door_cycles: 0.0334
+    - gps_signal_quality: 0.0126
+    - humidity_percent: 0.0123
+    - airflow_rate_cfm: 0.0084
+    - internal_pressure_kpa: 0.0071
+
+--------------------------------------------------------------------------------
+
+Container ID: C015
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-07 16:35:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - door_cycles: 0.0371
+    - gps_signal_quality: 0.0258
+    - temperature_celsius: 0.0105
+    - humidity_percent: 0.0102
+    - airflow_rate_cfm: 0.0065
+
+--------------------------------------------------------------------------------
+
+Container ID: C010
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-07 09:19:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - door_cycles: 0.0242
+    - humidity_percent: 0.0179
+    - gps_signal_quality: 0.0145
+    - internal_pressure_kpa: 0.0076
+    - power_consumption_watts: 0.0051
+
+--------------------------------------------------------------------------------
+
+Container ID: C002
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-07 07:06:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - door_cycles: 0.0333
+    - door_open_time_sec: 0.0286
+    - humidity_percent: 0.0244
+    - gps_signal_quality: 0.0134
+    - airflow_rate_cfm: 0.0041
+
+--------------------------------------------------------------------------------
+
+Container ID: C020
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-07 13:37:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - door_cycles: 0.0216
+    - humidity_percent: 0.0159
+    - gps_signal_quality: 0.0093
+    - temperature_celsius: 0.0074
+    - internal_pressure_kpa: 0.0069
+
+--------------------------------------------------------------------------------
+
+Container ID: C005
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-07 12:21:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - door_open_time_sec: 0.0450
+    - door_cycles: 0.0214
+    - humidity_percent: 0.0214
+    - gps_signal_quality: 0.0211
+    - airflow_rate_cfm: 0.0049
+
+--------------------------------------------------------------------------------
+
+Container ID: C001
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-05 13:06:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - humidity_percent: 0.0172
+    - door_cycles: 0.0170
+    - door_open_time_sec: 0.0155
+    - gps_signal_quality: 0.0145
+    - airflow_rate_cfm: 0.0097
+
+--------------------------------------------------------------------------------
+
+Container ID: C004
+  >  Current Condition: Moderate
+  >  Last Anomalous Event: 2025-07-07 10:30:56
+  >  Recommended Action: Proactive check recommended. Schedule within 10 days.
+  >  Top Contributing Factors:
+    - humidity_percent: 0.0286
+    - door_cycles: 0.0196
+    - airflow_rate_cfm: 0.0076
+    - temperature_celsius: 0.0071
+    - gps_signal_quality: 0.0064
+
+--------------------------------------------------------------------------------

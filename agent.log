@@ -1,0 +1,14 @@
+2025-07-25 22:25:15,441 - INFO - Output directory created: outputs
+2025-07-25 22:25:15,441 - INFO - Models directory created: models
+2025-07-25 22:25:15,441 - INFO - Agent initialized with configurations.
+2025-07-25 22:25:15,441 - INFO - 
+--- Starting Falcontag Predictive Maintenance AI Agent Process ---
+2025-07-25 22:25:15,441 - INFO - Attempting to load data from: data/sensor_data.csv
+2025-07-25 22:25:15,441 - ERROR - Error: Data file not found at data/sensor_data.csv
+2025-07-25 22:25:15,441 - CRITICAL - An unrecoverable error occurred during agent execution: Data file not found: data/sensor_data.csv
+Traceback (most recent call last):
+  File "C:\Users\willi\Documents\Projects\falcontag\predictive-maintenance-agent\agent.py", line 1078, in run
+    self.load_data()
+  File "C:\Users\willi\Documents\Projects\falcontag\predictive-maintenance-agent\agent.py", line 84, in load_data
+    raise FileNotFoundError(f"Data file not found: {self.data_path}")
+FileNotFoundError: Data file not found: data/sensor_data.csv

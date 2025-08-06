@@ -1,0 +1,78 @@
+Falcontag Predictive Maintenance AI Agent - Compliance Report
+======================================================================
+Report Generated: 2025-08-01 17:49:47
+Data Analyzed: 5000 records from 2025-06-20 to 2025-07-08
+----------------------------------------------------------------------
+Overall Condition Summary:
+  - Total Records: 5000
+  - Total Anomalous Records (Moderate/Severe): 500 (10.00%)
+  - Anomaly Thresholds: Moderate > 0.0009, Severe > 0.0018
+----------------------------------------------------------------------
+Detailed Findings for Top Anomalous Equipment:
+  - Equipment ID: C012 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: door_open_time_sec: 0.0194, humidity_percent: 0.0029, door_cycles:
+      0.0025
+  - Equipment ID: C003 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: door_open_time_sec: 0.0132, power_consumption_watts: 0.0051,
+      door_cycles: 0.0030
+  - Equipment ID: C007 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: door_cycles: 0.0027, door_open_time_sec: 0.0025,
+      power_consumption_watts: 0.0025
+  - Equipment ID: C019 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: door_open_time_sec: 0.0501, internal_pressure_kpa: 0.0034,
+      door_cycles: 0.0032
+  - Equipment ID: C011 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: door_open_time_sec: 0.0266, power_consumption_watts: 0.0030,
+      temperature_celsius: 0.0023
+  - Equipment ID: C006 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: door_cycles: 0.0039, power_consumption_watts: 0.0027,
+      door_open_time_sec: 0.0017
+  - Equipment ID: C005 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: door_open_time_sec: 0.0184, power_consumption_watts: 0.0031,
+      door_cycles: 0.0019
+  - Equipment ID: C015 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: door_cycles: 0.0028, power_consumption_watts: 0.0027, vibration_g:
+      0.0017
+  - Equipment ID: C001 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: door_open_time_sec: 0.0072, power_consumption_watts: 0.0037,
+      door_cycles: 0.0026
+  - Equipment ID: C017 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: door_open_time_sec: 0.0566, internal_pressure_kpa: 0.0043,
+      power_consumption_watts: 0.0039
+  - Equipment ID: C016 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: door_open_time_sec: 0.0972, internal_pressure_kpa: 0.0044,
+      door_cycles: 0.0025
+  - Equipment ID: C013 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: power_consumption_watts: 0.0030, door_cycles: 0.0021,
+      gps_signal_quality: 0.0020
+  - Equipment ID: C008 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: power_consumption_watts: 0.0037, door_cycles: 0.0027, vibration_g:
+      0.0025
+  - Equipment ID: C009 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: door_cycles: 0.0034, power_consumption_watts: 0.0022,
+      gps_signal_quality: 0.0019
+  - Equipment ID: C018 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: temperature_celsius: 0.0035, door_cycles: 0.0032,
+      power_consumption_watts: 0.0029
+  - Equipment ID: C002 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: door_open_time_sec: 0.0218, power_consumption_watts: 0.0034,
+      vibration_g: 0.0025
+  - Equipment ID: C004 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: power_consumption_watts: 0.0031, door_cycles: 0.0030, vibration_g:
+      0.0017
+  - Equipment ID: C014 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: power_consumption_watts: 0.0023, temperature_celsius: 0.0022,
+      door_cycles: 0.0021
+  - Equipment ID: C010 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: power_consumption_watts: 0.0042, vibration_g: 0.0029,
+      internal_pressure_kpa: 0.0015
+  - Equipment ID: C020 | Condition: Moderate | Action: Check/Change within 10 days
+        Top Contributing Sensors: door_cycles: 0.0044, power_consumption_watts: 0.0031, vibration_g:
+      0.0025
+----------------------------------------------------------------------
+Recommendation:
+  - The detected anomalies require further investigation. For equipment flagged as 'Severe',
+immediate action is recommended. For 'Moderate' equipment, a more frequent monitoring schedule or
+preventative checks should be considered. Use the generated interactive dashboard for detailed
+insights and root cause analysis.
+----------------------------------------------------------------------

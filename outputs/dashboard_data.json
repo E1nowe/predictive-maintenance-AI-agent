@@ -1,0 +1,35 @@
+{
+    "overallStatus": "Severe",
+    "moderateThreshold": 0.0013502982678498202,
+    "severeThreshold": 0.0027345291898758046,
+    "timestamp": "2025-07-25 22:13:09",
+    "dataSource": "pharmaceutical_sensor_data_v2.csv",
+    "totalRecords": 5000,
+    "goodCount": 4500,
+    "moderateCount": 400,
+    "severeCount": 100,
+    "conditionColors": {
+        "Good": "green",
+        "Moderate": "orange",
+        "Severe": "red"
+    },
+    "plotTimeWindowDays": 30,
+    "topAnomalyFeaturesCount": 3,
+    "topAnomalousContainersCount": 10,
+    "reportFileName": "falcontag_compliance_report.txt",
+    "anomaliesCsvFileName": "anomalies_detected_detailed.csv",
+    "conditionCountsPlotFileName": "condition_counts_by_equipment.png",
+    "reconstructionErrorPlotFileName": "reconstruction_error_distribution.png",
+    "topAnomalousContainers": [
+        {
+            "equipment_id": "C013",
+            "latest_condition": "Moderate",
+            "latest_anomaly_score": "0.0014",
+            "top_contributing_sensors": [
+                "door_cycles: 0.0141",
+                "vibration_g: 0.0076",
+                "temperature_celsius: 0.0027"
+            ]
+        }
+    ]
+}
