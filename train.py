@@ -117,7 +117,7 @@ def main():
     """Main function to run the complete training pipeline."""
     logger.info("--- Starting Falcontag AI Agent Model Training Process ---")
     try:
-        # Load and preprocess data
+        # Load and preprocess dat
         df = load_data()
         scaled_data = preprocess_data(df)
         
